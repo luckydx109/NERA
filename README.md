@@ -39,6 +39,18 @@
 
 ---
 
+## Preview
+
+<p align="center">
+  <img src="docs/assets/nera-ui-preview.png" alt="NERA UI preview — Home, Stats, Settings (Light and Dark themes)" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Design render preview from the app code (Light &amp; Dark themes).</sub>
+</p>
+
+---
+
 ## Features
 
 | Feature | What it does |

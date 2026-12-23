@@ -26,7 +26,7 @@ Result: **28 passed, 0 failed, 0 errors, 0 skipped**
 | --- | --- |
 | Native CMake/NDK build of `libhev-socks5-tunnel.so` (`arm64-v8a`, `armeabi-v7a`, `x86_64`) | PASSED |
 | `assembleDebug` (`app-debug.apk`, 22,899,832 bytes) | PASSED |
-| `assembleRelease` with R8 minification & resource shrinking + signing (`NERA-liquid-v1.0.0-release-signed.apk`, 3,286,352 bytes) | PASSED |
+| `assembleRelease` with R8 minification & resource shrinking + signing (`NERA.apk`, 3,286,352 bytes) | PASSED |
 | `lintVitalRelease` | PASSED |
 | `zipalign -c -P 16 4` (16 KB page alignment) | PASSED |
 | `llvm-readelf` ELF `LOAD` alignment (`0x4000` / 16 KB across all 3 ABIs) | PASSED |

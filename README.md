@@ -21,12 +21,12 @@
 ## Download APK
 
 <p align="center">
-  <a href="https://github.com/luckydx109/NERA/releases/latest/download/NERA-liquid-v1.0.0-release-signed.apk">
+  <a href="https://github.com/luckydx109/NERA/releases/latest/download/NERA.apk">
     <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Download%20NERA%20v1.0.0%20APK-3.1%20MB%20(Signed)-E0568F?style=for-the-badge" alt="Download NERA v1.0.0 APK" />
   </a>
 </p>
 
-- **Direct file:** [`NERA-liquid-v1.0.0-release-signed.apk`](https://github.com/luckydx109/NERA/releases/latest/download/NERA-liquid-v1.0.0-release-signed.apk) (`3.13 MB`, universal ABIs: `arm64-v8a`, `armeabi-v7a`, `x86_64`, 16 KB page-aligned)
+- **Direct file:** [`NERA.apk`](https://github.com/luckydx109/NERA/releases/latest/download/NERA.apk) (`3.13 MB`, universal ABIs: `arm64-v8a`, `armeabi-v7a`, `x86_64`, 16 KB page-aligned)
 - **All releases:** [GitHub Releases](https://github.com/luckydx109/NERA/releases)
 - **SHA-256:** `5FF0E22BDB26A6D0C9A70E9C708D6BDC9072B447CAF05C9580767AB467CA0ECD`
 

@@ -1,0 +1,65 @@
+NERA
+Copyright 2026 NERA Contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+================================================================================
+Third-Party Software Notices
+================================================================================
+
+This repository includes source code from the following open-source projects:
+
+1. hev-socks5-tunnel (v2.21.0)
+   License: MIT License
+   Copyright (c) 2022 hev
+   Source: https://github.com/heiher/hev-socks5-tunnel
+   Location: app/src/main/jni/hev-socks5-tunnel/
+
+2. hev-socks5-core
+   License: MIT License
+   Copyright (c) 2022 hev
+   Location: app/src/main/jni/hev-socks5-tunnel/src/core/
+
+3. hev-task-system
+   License: MIT License
+   Copyright (c) 2022 hev
+   Location: app/src/main/jni/hev-socks5-tunnel/third-part/hev-task-system/
+
+4. libyaml (v0.2.5)
+   License: MIT License
+   Copyright (c) 2022 hev (build integration) & Kirill Simonov (libyaml)
+   Location: app/src/main/jni/hev-socks5-tunnel/third-part/yaml/
+
+5. lwIP
+   License: BSD-3-Clause License
+   Copyright (c) 2001, 2002 Swedish Institute of Computer Science
+   Location: app/src/main/jni/hev-socks5-tunnel/third-part/lwip/
+
+================================================================================
+Runtime JVM / Android Libraries (Fetched via Maven/Google during build)
+================================================================================
+
+- AndroidX Core KTX, Lifecycle, Activity Compose, Jetpack Compose BOM,
+  Navigation Compose, Room, DataStore, WorkManager, Kotlin Coroutines, OkHttp
+  License: Apache License 2.0
+
+- JUnit 4 (unit testing only)
+  License: Eclipse Public License 1.0
+
+================================================================================
+Optional Remote Filter Lists (NOT bundled; downloaded directly by the user)
+================================================================================
+
+- AdGuard DNS Filter (GPL-3.0)
+- HaGeZi DNS Blocklists (GPL-3.0)
+- StevenBlack Unified Hosts (MIT)
+
+================================================================================
+Trademark Notice
+================================================================================
+
+NERA is an independent open-source project and is not affiliated with, endorsed
+by, or sponsored by any third-party platform, browser, streaming service, or
+device manufacturer. Any product names, package identifiers, or trademarks
+referenced in source code for technical interoperability belong exclusively to
+their respective owners.

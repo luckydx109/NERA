@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Enforce HTTPS-only connections for all HTTP/DoH/filter-list downloads.
+    System certificates only: we never trust user-installed certificates and
+    never intercept or decrypt HTTPS traffic.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

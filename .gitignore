@@ -1,0 +1,41 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+app/.cxx/
+.externalNativeBuild/
+
+# Local environment config (contains machine-specific SDK path)
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+captures/
+*.hprof
+
+# Built binaries & packages (distributed via GitHub Releases, not git history)
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+
+# Signing keys & secrets (NEVER commit!)
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+*password*.txt
+
+# OS & logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

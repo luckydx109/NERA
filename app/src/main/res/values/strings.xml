@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NERA</string>
+    <string name="notification_channel_vpn">Protection Status</string>
+    <string name="notification_channel_vpn_desc">Shows when NERA is protecting your phone.</string>
+    <string name="notification_channel_quiet">Quiet Background Status</string>
+    <string name="notification_channel_quiet_desc">Minimal silent status for Background Mode. You can turn this off here to hide the notification completely.</string>
+    <string name="notification_channel_updates">Blocklist Updates</string>
+    <string name="notification_channel_updates_desc">Lets you know when ad-blocking lists refresh.</string>
+    <string name="notification_title_active">NERA is protecting your phone</string>
+    <string name="notification_title_paused">NERA is paused</string>
+    <string name="notification_title_error">NERA needs attention</string>
+    <string name="notification_title_quiet">NERA running quietly</string>
+    <string name="notification_action_open">Open</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="notification_action_stop">Turn off</string>
+    <string name="skipper_youtube_label">NERA Ad Skipper (YouTube)</string>
+    <string name="skipper_youtube_description">Presses Skip on YouTube ads and mutes the sound while an ad plays. Looks only at the YouTube and YouTube Music apps. Nothing is saved or sent.</string>
+    <string name="skipper_music_label">NERA Ad Mute (Spotify)</string>
+</resources>
